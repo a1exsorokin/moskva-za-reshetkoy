@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Интерактивный исторический атлас бывших мест заключения Москвы.">
+  <title>Москва за решёткой — исторический атлас</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet">
+  <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">МОСКВА ЗА РЕШЁТКОЙ <span>Исторический атлас</span></a>
+    <nav>
+      <a href="#about">О проекте</a>
+      <a href="#map-section">Карта</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#sources">Источники</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">История города через историю мест заключения</p>
+        <h1>Москва<br>за решёткой</h1>
+        <p class="hero-lead">Тюрьмы, полицейские части, монастыри и лагеря — места, через которые можно прочитать сложную историю Москвы.</p>
+        <a class="button button-wine" href="#map-section">Исследовать карту</a>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div>
+        <p class="eyebrow dark">01 / Замысел</p>
+        <h2>Город<br>по другую сторону стен</h2>
+      </div>
+      <p>Этот проект собирает места Москвы, которые в разные эпохи были связаны с заключением, полицейским надзором, принудительным содержанием или памятью о репрессиях. В каталоге намеренно разделяются собственно тюрьмы, полицейские арестные помещения, монастырские пространства, башни и лагеря: их функции и исторический контекст не были одинаковыми.</p>
+    </section>
+
+    <section class="map-section section" id="map-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">02 / География памяти</p>
+          <h2>Карта бывших мест заключения</h2>
+        </div>
+        <p class="muted">Выберите объект в каталоге или нажмите на метку. Часть мест имеет только ориентировочную привязку: точное положение исторических корпусов требует архивной проверки.</p>
+      </div>
+      <div class="map-tools">
+        <input id="search" type="search" placeholder="Найти объект по названию…" aria-label="Поиск по объектам">
+        <select id="typeFilter" aria-label="Фильтр по типу">
+          <option value="all">Все типы объектов</option>
+          <option value="Тюрьма">Тюрьмы</option>
+          <option value="Концлагерь">Концентрационные лагеря</option>
+          <option value="Полицейская часть">Полицейские части</option>
+          <option value="Монастырь">Монастыри</option>
+          <option value="Башня">Башни</option>
+          <option value="Другое">Другие объекты</option>
+        </select>
+      </div>
+      <div id="map" role="application" aria-label="Интерактивная карта OpenStreetMap с историческими объектами"></div>
+      <p class="map-caption">Картографическая основа — OpenStreetMap. Метки с пометкой «ориентир» не следует считать точной локализацией исторического здания.</p>
+    </section>
+
+    <section class="catalog-section section" id="catalog">
+      <p class="eyebrow dark">03 / Каталог</p>
+      <h2>Бывшие места заключения Москвы</h2>
+      <p class="muted catalog-intro">Список включает объекты из исследовательского задания. Исторические сведения, даты и адреса помечены по степени подтверждённости; спорные случаи нельзя публиковать как установленный факт без дополнительной проверки.</p>
+      <div class="catalog-count" id="count"></div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="method section" id="sources">
+      <div>
+        <p class="eyebrow">04 / Источники и метод</p>
+        <h2>История требует проверки</h2>
+        <p>Для каждого объекта следует отдельно установить: историческое название, функцию, даты использования, точное расположение, тип заключённых и современное состояние участка. Особенно важно не смешивать царские лагеря для военнопленных Первой мировой войны, лагеря раннего советского периода и более позднюю систему ГУЛАГа.</p>
+      </div>
+      <div class="source-list">
+        <a href="https://mos80.ru/t/troparyovo_tyufeleva/jails.html" target="_blank" rel="noopener">Энциклопедия «Москва» (1980): статья «Тюрьмы» ↗</a>
+        <a href="https://iriran.ru/sites/default/files/2022-07/mol1.pdf" target="_blank" rel="noopener">И. В. Удовенко. «Лагерная система мест заключения в Московском регионе» ↗</a>
+        <a href="https://maplibre.org/maplibre-gl-js/docs/" target="_blank" rel="noopener">Документация MapLibre GL JS ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>МОСКВА ЗА РЕШЁТКОЙ</strong>
+    <span>Цифровой историко-географический проект · Учебная версия</span>
+  </footer>
+
+  <dialog id="detailDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="Закрыть">×</button>
+    <p class="eyebrow dark" id="detailType"></p>
+    <h2 id="detailTitle"></h2>
+    <p class="detail-period" id="detailPeriod"></p>
+    <div id="detailText"></div>
+    <p class="verification" id="detailVerification"></p>
+    <a id="mapSearch" class="text-link" href="#" target="_blank" rel="noopener">Найти объект на OpenStreetMap ↗</a>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
