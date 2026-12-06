@@ -16,7 +16,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Municipal_Album_1.054_Scherbatova_Hospital.jpg/1280px-Municipal_Album_1.054_Scherbatova_Hospital.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photoLink": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Municipal_Album_1.054_Scherbatova_Hospital.jpg/1280px-Municipal_Album_1.054_Scherbatova_Hospital.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
     "id": 2,
@@ -32,7 +31,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%B2_%D0%9F%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D1%86%D0%B0%D1%85.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "photoLink": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%B2_%D0%9F%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D1%86%D0%B0%D1%85.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": 3,
@@ -48,7 +46,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/5/58/Basman_polismen_house.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "photoLink": "https://upload.wikimedia.org/wikipedia/commons/5/58/Basman_polismen_house.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
   {
     "id": 4,
@@ -64,7 +61,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/get-altay/10156117/2a0000018c19804113ca4128da6ad8927c75/L_height",
-    "photoLink": "https://avatars.mds.yandex.net/get-altay/10156117/2a0000018c19804113ca4128da6ad8927c75/L_height"
   },
   {
     "id": 5,
@@ -80,7 +76,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://putidorogi-nn.ru/images/stories/evropa/rossiya/blagoveshhenskaya_bashnya_2.jpg",
-    "photoLink": "https://putidorogi-nn.ru/images/stories/evropa/rossiya/blagoveshhenskaya_bashnya_2.jpg"
   },
   {
     "id": 6,
@@ -96,7 +91,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://pastvu.com/_p/a/z/a/i/zaihk6wrljpfrarxdd.jpg",
-    "photoLink": "https://pastvu.com/_p/a/z/a/i/zaihk6wrljpfrarxdd.jpg"
   },
   {
     "id": 7,
@@ -112,7 +106,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://weekendo.ru/wp-content/uploads/2023/06/IMG_9745.jpg",
-    "photoLink": "https://weekendo.ru/wp-content/uploads/2023/06/IMG_9745.jpg"
   },
   {
     "id": 8,
@@ -128,7 +121,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C.jpg/500px-%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "photoLink": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C.jpg/500px-%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
   },
   {
     "id": 9,
@@ -144,7 +136,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kitay_gorod10.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-    "photoLink": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kitay_gorod10.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original"
   },
   {
     "id": 10,
@@ -160,7 +151,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Conception_Monastery_1882.jpg/500px-Conception_Monastery_1882.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "photoLink": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Conception_Monastery_1882.jpg/500px-Conception_Monastery_1882.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
   },
   {
     "id": 11,
@@ -176,7 +166,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://thumb.wikimedia.org/wikipedia/ru/thumb/0/05/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D1%8B_1913.jpeg/500px-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D1%8B_1913.jpeg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "photoLink": "https://thumb.wikimedia.org/wikipedia/ru/thumb/0/05/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D1%8B_1913.jpeg/500px-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D1%8B_1913.jpeg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
   },
   {
     "id": 12,
@@ -192,7 +181,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ivanovsky_Convent%2C_Moscow%2C_early_1880s.jpg/500px-Ivanovsky_Convent%2C_Moscow%2C_early_1880s.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "photoLink": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ivanovsky_Convent%2C_Moscow%2C_early_1880s.jpg/500px-Ivanovsky_Convent%2C_Moscow%2C_early_1880s.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
   },
   {
     "id": 13,
@@ -208,7 +196,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": null,
-    "photoLink": null
   },
   {
     "id": 14,
@@ -224,7 +211,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/i?id=f7351398b13327315966b204b7bb7af6_l-1980598-images-thumbs&n=13",
-    "photoLink": "https://avatars.mds.yandex.net/i?id=f7351398b13327315966b204b7bb7af6_l-1980598-images-thumbs&n=13"
   },
   {
     "id": 15,
@@ -240,7 +226,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/i?id=081de234b5b34fc68cb24bd74dbdc962_l-4266390-images-thumbs&n=13",
-    "photoLink": "https://avatars.mds.yandex.net/i?id=081de234b5b34fc68cb24bd74dbdc962_l-4266390-images-thumbs&n=13"
   },
   {
     "id": 16,
@@ -256,7 +241,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://www.ao-avtomatika.ru/k100/images/tild6534-3938-4863-b338-393263643039__181.jpg",
-    "photoLink": "https://www.ao-avtomatika.ru/k100/images/tild6534-3938-4863-b338-393263643039__181.jpg"
   },
   {
     "id": 17,
@@ -272,7 +256,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/i?id=7c752bd11757b8da2e1a5c094ad7db1e_l-5882635-images-thumbs&n=13",
-    "photoLink": "https://avatars.mds.yandex.net/i?id=7c752bd11757b8da2e1a5c094ad7db1e_l-5882635-images-thumbs&n=13"
   },
   {
     "id": 18,
@@ -288,7 +271,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://www.vao-moscow.ru/wp-content/uploads/2016/10/NfnXLuE-LOI.jpg",
-    "photoLink": "https://www.vao-moscow.ru/wp-content/uploads/2016/10/NfnXLuE-LOI.jpg"
   },
   {
     "id": 19,
@@ -304,7 +286,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://pastvu.com/_p/d/z/7/f/z7fdk0dhceg7clg8yd.png",
-    "photoLink": "https://pastvu.com/_p/d/z/7/f/z7fdk0dhceg7clg8yd.png"
   },
   {
     "id": 20,
@@ -320,7 +301,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": null,
-    "photoLink": null
   },
   {
     "id": 21,
@@ -336,7 +316,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Municipal_Album_1.143_Protochny_pumps.jpg/500px-Municipal_Album_1.143_Protochny_pumps.jpg",
-    "photoLink": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Municipal_Album_1.143_Protochny_pumps.jpg/500px-Municipal_Album_1.143_Protochny_pumps.jpg"
   },
   {
     "id": 22,
@@ -352,7 +331,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/get-entity_search/30003/112318738/S600xU_2x",
-    "photoLink": "https://avatars.mds.yandex.net/get-entity_search/30003/112318738/S600xU_2x"
   },
   {
     "id": 23,
@@ -368,7 +346,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/i?id=a01d9be3589f7ab84a2f1cc8ce4b9a84_l-4316581-images-thumbs&n=13",
-    "photoLink": "https://avatars.mds.yandex.net/i?id=a01d9be3589f7ab84a2f1cc8ce4b9a84_l-4316581-images-thumbs&n=13"
   },
   {
     "id": 24,
@@ -384,7 +361,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/i?id=384d1dc6c112f69e31df3fbe9b46b0b6_l-5333794-images-thumbs&n=13",
-    "photoLink": "https://avatars.mds.yandex.net/i?id=384d1dc6c112f69e31df3fbe9b46b0b6_l-5333794-images-thumbs&n=13"
   },
   {
     "id": 25,
@@ -400,7 +376,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/get-entity_search/2077223/1149284226/SUx104_2x",
-    "photoLink": "https://avatars.mds.yandex.net/get-entity_search/2077223/1149284226/SUx104_2x"
   },
   {
     "id": 26,
@@ -416,7 +391,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pokrovskiy_stavropigialniy_monastyr.JPG",
-    "photoLink": "https://commons.wikimedia.org/wiki/File:Pokrovskiy_stavropigialniy_monastyr.JPG?uselang=ru"
   },
   {
     "id": 27,
@@ -432,7 +406,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://um.mos.ru/img/unsafe/rs:fit:1920:0:0/f:webp/q:75/aHR0cHM6Ly91bS5tb3MucnUvY29udGVudC9pYmxvY2svZTUzL9GB0LXQu9C10LfQvdGR0LLRgdC60LDRjzEx0YExXzEuanBn",
-    "photoLink": "https://um.mos.ru/img/unsafe/rs:fit:1920:0:0/f:webp/q:75/aHR0cHM6Ly91bS5tb3MucnUvY29udGVudC9pYmxvY2svZTUzL9GB0LXQu9C10LfQvdGR0LLRgdC60LDRjzEx0YExXzEuanBn"
   },
   {
     "id": 28,
@@ -448,7 +421,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Wiki_Khitrovka_Market%2C_Church_in_Khitrovsky_Lane%2C_Moscow%2C_Russia.jpg/960px-Wiki_Khitrovka_Market%2C_Church_in_Khitrovsky_Lane%2C_Moscow%2C_Russia.jpg",
-    "photoLink": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Wiki_Khitrovka_Market%2C_Church_in_Khitrovsky_Lane%2C_Moscow%2C_Russia.jpg/960px-Wiki_Khitrovka_Market%2C_Church_in_Khitrovsky_Lane%2C_Moscow%2C_Russia.jpg"
   },
   {
     "id": 29,
@@ -464,7 +436,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://wgt-prod-storage.s3.amazonaws.com/media/products/imagefile/3257/ceaba9608a819a56b4d6a13aa4a8bec9.jpg",
-    "photoLink": "https://yandex.ru/images/search?search_client=unknown&text=Троицкая+башня&pos=0&rpt=simage&img_url=https%3A%2F%2Fwgt-prod-storage.s3.amazonaws.com%2Fmedia%2Fproducts%2Fimagefile%2F3257%2Fceaba9608a819a56b4d6a13aa4a8bec9.jpg&from=tabbar&lr=213"
   },
   {
     "id": 30,
@@ -480,7 +451,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Moscow%2C_Yauzskaya_11C1_%281%29.jpg/960px-Moscow%2C_Yauzskaya_11C1_%281%29.jpg",
-    "photoLink": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Moscow%2C_Yauzskaya_11C1_%281%29.jpg/960px-Moscow%2C_Yauzskaya_11C1_%281%29.jpg"
   },
   {
     "id": 31,
@@ -496,7 +466,6 @@ const places = [
     ],
     "locationNote": "ориентир по координатам из предоставленного материала",
     "photo": "https://avatars.mds.yandex.net/get-altay/15438512/2a000001976f8d8fbcaf594e758e0b005b23/orig",
-    "photoLink": "https://avatars.mds.yandex.net/get-altay/15438512/2a000001976f8d8fbcaf594e758e0b005b23/orig"
   },
   {
     "id": 32,
@@ -509,7 +478,6 @@ const places = [
     "coords": null,
     "locationNote": null,
     "photo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Vsehsvyatsky_stone_bridge._End_of_XVII_century_Moscow.jpg",
-    "photoLink": "https://commons.wikimedia.org/wiki/File:Vsehsvyatsky_stone_bridge._End_of_XVII_century_Moscow.jpg?uselang=ru"
   }
 ];
 
@@ -540,9 +508,6 @@ function openDetails(id) {
   const photoBlock = place.photo
     ? `<figure class="detail-figure">
          <img src="${escapeHtml(place.photo)}" alt="${escapeHtml(place.name)}" loading="lazy">
-         <figcaption>${place.photoLink
-           ? `<a href="${escapeHtml(place.photoLink)}" target="_blank" rel="noopener">Открыть источник фотографии ↗</a>`
-           : 'Фотография из предоставленного материала'}</figcaption>
        </figure>`
     : '';
 
