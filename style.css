@@ -96,3 +96,46 @@ dialog h2 { padding-right:25px; }
   cursor:pointer; font:600 10px Manrope,sans-serif;
 }
 .map-error { padding:24px; font:14px/1.6 Manrope,sans-serif; color:#74383d; }
+
+
+/* Карточки с современным состоянием и фотографиями */
+.card-current {
+  margin-top: -7px !important;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  color: var(--ink) !important;
+}
+.card-current::first-letter { color: var(--wine); }
+.detail-figure { margin: 0 0 26px; }
+.detail-figure img {
+  display: block;
+  width: 100%;
+  max-height: 390px;
+  object-fit: cover;
+  background: #e8e1d7;
+}
+.detail-figure figcaption {
+  padding-top: 8px;
+  color: var(--muted);
+  font: 11px/1.5 Manrope,sans-serif;
+}
+.detail-figure a { color: var(--wine); }
+.detail-section { margin: 22px 0; }
+.detail-section h3 {
+  margin: 0 0 8px;
+  color: var(--wine);
+  font: 700 11px/1.4 Manrope,sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+#detailText .detail-section p { margin: 0; }
+.current-status {
+  padding: 18px 20px;
+  background: #eee8df;
+  border-left: 3px solid var(--wine);
+}
+.detail-location {
+  margin-top: 18px;
+  color: var(--muted);
+  font: 12px/1.6 Manrope,sans-serif;
+}
