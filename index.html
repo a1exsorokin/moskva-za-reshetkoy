@@ -26,7 +26,7 @@
       <div class="hero-content">
         <p class="eyebrow">История города через историю мест заключения</p>
         <h1>Москва<br>за решёткой</h1>
-        <p class="hero-lead">Тюрьмы, полицейские части, монастыри и лагеря — места, через которые можно прочитать сложную историю Москвы.</p>
+        <p class="hero-lead">Тюрьмы, полицейские части, монастыри и лагеря — история этих мест и то, что находится на их месте сегодня.</p>
         <a class="button button-wine" href="#map-section">Исследовать карту</a>
       </div>
     </section>
@@ -60,27 +60,28 @@
         </select>
       </div>
       <div id="map" role="application" aria-label="Интерактивная карта OpenStreetMap с историческими объектами"></div>
-      <p class="map-caption">Картографическая основа — OpenStreetMap. Метки с пометкой «ориентир» не следует считать точной локализацией исторического здания.</p>
+      <p class="map-caption">Некоторые лагеря и учреждения известны только по району расположения: их точки на карте являются ориентирами, а не точными адресами.</p>
     </section>
 
     <section class="catalog-section section" id="catalog">
       <p class="eyebrow dark">03 / Каталог</p>
       <h2>Бывшие места заключения Москвы</h2>
-      <p class="muted catalog-intro">Список включает объекты из исследовательского задания. Исторические сведения, даты и адреса помечены по степени подтверждённости; спорные случаи нельзя публиковать как установленный факт без дополнительной проверки.</p>
+      <p class="muted catalog-intro">В карточках собраны исторические сведения, современное состояние зданий и территорий, а также фотографии сохранившихся объектов.</p>
       <div class="catalog-count" id="count"></div>
       <div class="cards" id="cards"></div>
     </section>
 
     <section class="method section" id="sources">
       <div>
-        <p class="eyebrow">04 / Источники и метод</p>
-        <h2>История требует проверки</h2>
-        <p>Для каждого объекта следует отдельно установить: историческое название, функцию, даты использования, точное расположение, тип заключённых и современное состояние участка. Особенно важно не смешивать царские лагеря для военнопленных Первой мировой войны, лагеря раннего советского периода и более позднюю систему ГУЛАГа.</p>
+        <p class="eyebrow">04 / Источники</p>
+        <h2>Материалы для изучения</h2>
+        <p>Исторические описания и сведения о современном состоянии объектов собраны по научным публикациям, городским и музейным материалам, а также официальным сайтам учреждений. Если точный адрес или современное использование не подтверждены, это прямо указано в карточке.</p>
       </div>
       <div class="source-list">
-        <a href="https://mos80.ru/t/troparyovo_tyufeleva/jails.html" target="_blank" rel="noopener">Энциклопедия «Москва» (1980): статья «Тюрьмы» ↗</a>
+        <a href="https://mos80.ru/t/troparyovo_tyufeleva/jails.html" target="_blank" rel="noopener">Энциклопедия «Москва»: статья «Тюрьмы» ↗</a>
         <a href="https://iriran.ru/sites/default/files/2022-07/mol1.pdf" target="_blank" rel="noopener">И. В. Удовенко. «Лагерная система мест заключения в Московском регионе» ↗</a>
-        <a href="https://maplibre.org/maplibre-gl-js/docs/" target="_blank" rel="noopener">Документация MapLibre GL JS ↗</a>
+        <a href="https://www.culture.ru/objects/1654/ioanno-predtechenskii-stavropigialnyi-zhenskii-monastyr-v-moskve" target="_blank" rel="noopener">Культура.РФ: Иоанно-Предтеченский монастырь ↗</a>
+        <a href="https://www.kreml.ru/" target="_blank" rel="noopener">Музеи Московского Кремля ↗</a>
       </div>
     </section>
   </main>
@@ -96,7 +97,6 @@
     <h2 id="detailTitle"></h2>
     <p class="detail-period" id="detailPeriod"></p>
     <div id="detailText"></div>
-    <p class="verification" id="detailVerification"></p>
     <a id="mapSearch" class="text-link" href="#" target="_blank" rel="noopener">Найти объект на OpenStreetMap ↗</a>
   </dialog>
 
